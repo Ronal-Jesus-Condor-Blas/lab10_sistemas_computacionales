@@ -1,0 +1,6 @@
+Historial de comandos:
+- uso de malloc
+- memoria dinamica
+- lista enlazada
+- segunda palabra
+- primera prueba
